@@ -17,10 +17,14 @@ Animated Months is a live wallpaper that shows the month's name in big, heavy le
 - **Always this month.** It shows the real month and turns over on the first by itself, so it stays right even if it runs for weeks. Tap any month in Settings to preview it.
 - **Breathing letters.** Each letter stretches and settles on its own slow rhythm, so the word never moves the same way twice. Tap the word to pause it.
 - **Seven languages.** English, French, German, Spanish, Japanese, Persian and Hebrew, each in a typeface made for its script, with right-to-left text handled properly.
-- **Your look.** Any background and text colour, five display fonts from clean to retro, and a dimmer for a softer screen at night.
+- **Your look.** Any background and text colour, 15+ display fonts from magazine to army stencil to digital clock, and a dimmer for a softer screen at night.
+- **A clock, your way.** Time and date in the corner, in 24-hour or 12-hour time, or hidden.
+- **Share a look.** Copy a link that opens the wallpaper with your font, colours, language and clock.
 - **Any screen.** The word sizes itself to fit, from a phone to a 4K monitor, and stays sharp on Retina and high-resolution displays.
 - **Stays awake.** The screen doesn't sleep or switch to the screensaver while the wallpaper is showing in a browser tab, in browsers that support it.
 - **Offline and private.** One file with the fonts built in. No accounts, no tracking and no network requests.
+
+![The word FEBRUARY in all the display fonts, from Inter to DSEG14](docs/fonts.png)
 
 ![November in Persian, Japanese and Hebrew](docs/languages.png)
 
@@ -59,15 +63,27 @@ https://shazmoghaddam.github.io/animated-months-live-wallpaper/wallpaper/
 ### Settings
 
 - **Month:** tap any month to preview it. The dot marks this month. Previews aren't saved, so the wallpaper always opens on this month.
+- **Font:** a dropdown with every name in its own typeface. The arrow keys try each one on the word straight away.
+
+  | Style | Fonts |
+  | --- | --- |
+  | Clean | Inter, Poppins, Montserrat |
+  | Tall | Oswald Light, Smooch Sans, Sofia Sans Extra Condensed |
+  | Classic | Bodoni Moda, Limelight |
+  | Retro | Shrikhand, Monoton, Rubik Mono |
+  | Stencil | Stardos Stencil, Allerta Stencil, Black Ops |
+  | Dots and digital | Doto, Codystar, DSEG14 (a segment display, so accents are left off) |
+
 - **Language:** seven languages. Persian and Hebrew show the everyday names for the January to December months in their own script. Japanese, Persian and Hebrew use their own typeface, so the font choice is set by the language.
-- **Animation:** breathing on or off.
+- **Breathing motion:** on or off.
 - **Colours:** any background and text colour.
-- **Dim:** darkens the whole screen by up to 50%, for night time.
-- **Font:** Inter, Poppins, Montserrat, Rubik Mono or Monoton.
+- **Dim:** darkens the word and background by up to 50%, for night time. The clock stays bright.
+- **Clock:** show or hide it, and choose 24-hour or 12-hour time.
+- **Copy link to this look:** copies a link that carries your settings (on a phone it opens the share sheet). Opening one doesn't replace the other person's saved settings until they change something themselves.
 
-Everything except the previewed month is saved in your browser.
+Everything except the previewed month is saved in your browser, so it opens the way you left it. If your device asks for reduced motion, shared looks open without the breathing.
 
-![Settings open, with a Persian blue background, off-white text and the Monoton font](docs/settings.png)
+![Settings open with the font dropdown showing, over a Persian blue background and off-white text in Bodoni Moda](docs/settings.png)
 
 ## Run it yourself
 
@@ -113,7 +129,7 @@ python3 docs/capture.py
 
 ## Credits
 
-Typefaces Inter, Poppins, Montserrat, Rubik Mono One, Monoton, Reem Kufi, Noto Sans Hebrew and Noto Sans JP, all under the SIL Open Font License and embedded in the page. The site and banner also use Fraunces (OFL). Wallpaper apps [Plash](https://sindresorhus.com/plash) by Sindre Sorhus and [Lively Wallpaper](https://www.rocksdanister.com/lively/) by rocksdanister.
+Typefaces Inter, Poppins, Montserrat, Rubik Mono One, Monoton, Bodoni Moda, Oswald, Smooch Sans, Sofia Sans Extra Condensed, Shrikhand, Limelight, Stardos Stencil, Allerta Stencil, Black Ops One, Doto, Codystar, DSEG14 (by keshikan), Reem Kufi, Noto Sans Hebrew and Noto Sans JP, all under the SIL Open Font License and embedded in the page. The site and banner also use Fraunces (OFL). Wallpaper apps [Plash](https://sindresorhus.com/plash) by Sindre Sorhus and [Lively Wallpaper](https://www.rocksdanister.com/lively/) by rocksdanister.
 
 ## Licence
 
